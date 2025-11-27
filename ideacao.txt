@@ -1,0 +1,40 @@
+1 passo: fazer uma lista de 200 palavras distintas
+2 passo: separar em facil (palavras com ate 5 letras) e dificil (palavras com mais de 5 letras)
+3 passo: jogador tem 6 tentativas
+4 passo: mostrar as letras erradas 
+5 passo: parabens de acordo com a os erros
+    5.1: 0 erros - fantastico
+         1 erro - muito bem
+         2 erros - ta bom
+         3 erros - ta na media
+         4 erros - vai estudar
+         5 erros - foi por pouco
+
+
+deasfios: 
+    mostrar as letras erradas
+    mostrar posicao das letras e repor elas quando acertadas
+
+
+simular:
+
+PARALELEPIPEDO
+
+
+
+
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+Palavras erradas: [ ]
+Erros: 0 / 6 
+
+
+
+
+P _ _ _ _ _ _ _ P _ P _ _ _ 
+
+Palavras erradas: [ U X T ]
+Erros: 3 / 6 
+
+
+
+
